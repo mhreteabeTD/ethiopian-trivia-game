@@ -1,0 +1,50 @@
+{
+  "app": {
+    "title": "የኢትዮጵያ ታዋቂዎች ትሪቪያ",
+    "subtitle": "ጨዋታ ይምረጡ እና ይጫወቱ",
+    "playNow": "ጨዋታ ጀምር"
+  },
+  "nav": {
+    "home": "መነሻ",
+    "languageToggle": "English"
+  },
+  "home": {
+    "chooseGame": "ጨዋታ ይምረጡ",
+    "players": "ተጫዋቾች"
+  },
+  "lobby": {
+    "waiting": "ተጫዋቾችን በመጠበቅ ላይ...",
+    "startGame": "ጨዋታ ጀምር",
+    "back": "ተመለስ"
+  },
+  "game": {
+    "score": "ነጥብ",
+    "timeLeft": "ቀረ የቀረ ጊዜ",
+    "submit": "አስገባ",
+    "comingSoon": "በቅርብ ይመጣል",
+    "playingAs": "እንደ",
+    "back": "ተመለስ"
+  },
+  "games": {
+    "whoami": {
+      "title": "እኔ ማን ነኝ?",
+      "description": "ከጥቆማዎች ታዋቂውን ሰው ይገምቱ"
+    },
+    "feud": {
+      "title": "የታዋቂዎች ክርክር",
+      "description": "የተወያዩ መልሶችን በፍጥነት ይገምቱ"
+    },
+    "jeopardy": {
+      "title": "ጄፓርዲ",
+      "description": "ምድብ እና ነጥብ ይምረጡ ጥያቄውን ይመልሱ"
+    },
+    "mashup": {
+      "title": "የታዋቂዎች ማይቀረጽ",
+      "description": "ሁለት ታዋቂዎችን ከተደራደረ ፊት ይለዩ"
+    },
+    "songguess": {
+      "title": "ዘፈን ይገምቱ",
+      "description": "ከቃላት ዘፈንን እና አርቲስቱን ይገምቱ"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "image": "/assets/mashups/teddy-aster.jpg",
+    "celebrities": [
+      { "en": "Teddy Afro", "am": "ቴዲ አፍሮ" },
+      { "en": "Aster Aweke", "am": "አስቴር አወቀ" }
+    ],
+    "hints": [
+      {
+        "am": "አንዱ የፖፕ ሙዚቀኛ ነው።",
+        "en": "One is a pop musician."
+      }
+    ],
+    "difficulty": "medium",
+    "points": 100
+  }
+]

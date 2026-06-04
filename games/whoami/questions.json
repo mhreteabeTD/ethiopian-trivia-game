@@ -1,0 +1,12 @@
+[
+  {
+    "name": { "en": "Teddy Afro", "am": "ቴዲ አፍሮ" },
+    "clues": [
+      { "am": "የኢትዮጵያ ታዋቂ የፖፕ ሙዚቀኛ ነው።", "en": "He is a famous Ethiopian pop musician." },
+      { "am": "«ቲክ ቱርጌት» አልባም አላት።", "en": "He has the album 'Tikur Sew'." }
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "points": 100
+  }
+]

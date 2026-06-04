@@ -1,0 +1,93 @@
+[
+  {
+    "id": "song_1",
+    "song": { "am": "አለም ሲቀየር", "en": "Alem Sibneyer" },
+    "artist": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" },
+    "category": "Music",
+    "difficulty": "medium",
+    "language": "am",
+    "points": 100,
+    "reveal_style": "progressive",
+    "answer_requires": ["song", "artist"],
+    "lyrics": [
+      { "text": "አለም ሲቀየር", "reveal_order": 1 },
+      { "text": "ልብ ሲታመ", "reveal_order": 2 },
+      { "text": "ሰው ሲራቅ", "reveal_order": 3 },
+      { "text": "እኔ አልተራቅኩም", "reveal_order": 4 }
+    ],
+    "hints": [
+      {
+        "text": {
+          "am": "ይህ ዘፈን በ«የሰው ልጅ» አልባም ላይ ነው።",
+          "en": "This song is on the 'Yasteseryal' album."
+        },
+        "points_deduction": 15
+      },
+      {
+        "text": {
+          "am": "አርቲስቱ ቴዲ ነው።",
+          "en": "The artist is Teddy."
+        },
+        "points_deduction": 25
+      }
+    ]
+  },
+  {
+    "id": "song_2",
+    "song": { "am": "ቻርቻ", "en": "Checheho" },
+    "artist": { "am": "አስቴር አወቀ", "en": "Aster Aweke" },
+    "category": "Music",
+    "difficulty": "easy",
+    "language": "am",
+    "points": 80,
+    "reveal_style": "blanked",
+    "answer_requires": ["song"],
+    "lyrics": [
+      { "text": "ቻርቻ ቻርቻ", "reveal_order": 1 },
+      { "text": "ልብህን አታስብ", "reveal_order": 2 }
+    ],
+    "blanked_lyrics": "___ ___ ልብህን አታስብ",
+    "hints": [
+      {
+        "text": {
+          "am": "የአስቴር አወቀ ታዋቂ ዘፈን ነው።",
+          "en": "A famous Aster Aweke track."
+        },
+        "points_deduction": 10
+      }
+    ]
+  },
+  {
+    "id": "song_3",
+    "song": { "am": "ቲክ ቱርጌት", "en": "Tikur Sew" },
+    "artist": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" },
+    "category": "Music",
+    "difficulty": "hard",
+    "language": "am",
+    "points": 60,
+    "reveal_style": "full",
+    "answer_requires": ["song", "artist", "year"],
+    "year": 2012,
+    "lyrics": [
+      { "text": "ቲክ ቱርጌት ቲክ ቱርጌት", "reveal_order": 1 },
+      { "text": "የታሪክ ስም ነው", "reveal_order": 2 },
+      { "text": "በልብ ይኖራል", "reveal_order": 3 }
+    ],
+    "hints": [
+      {
+        "text": {
+          "am": "አልባሙ በ2012 ተለቀቀ።",
+          "en": "The album was released in 2012."
+        },
+        "points_deduction": 20
+      },
+      {
+        "text": {
+          "am": "ቴዲ አፍሮ ይዘፍናል።",
+          "en": "Performed by Teddy Afro."
+        },
+        "points_deduction": 15
+      }
+    ]
+  }
+]

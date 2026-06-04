@@ -1,0 +1,12 @@
+[
+  {
+    "question": {
+      "am": "ታዋቂ የኢትዮጵያ ሙዚቀኛ ስም ይነጥሩ",
+      "en": "Name a famous Ethiopian musician"
+    },
+    "answers": [
+      { "text": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" }, "points": 50 },
+      { "text": { "am": "አስቴር አወቀ", "en": "Aster Aweke" }, "points": 40 }
+    ]
+  }
+]

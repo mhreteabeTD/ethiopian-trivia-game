@@ -1,0 +1,178 @@
+[
+  {
+    "id": "teddy_afro",
+    "name": { "en": "Teddy Afro", "am": "ቴዲ አፍሮ" },
+    "category": "Music",
+    "image": "/assets/celebrities/teddy-afro.jpg",
+    "clues": [
+      {
+        "am": "የኢትዮጵያ ታዋቂ የፖፕ ሙዚቀኛ ነው።",
+        "en": "He is a famous Ethiopian pop musician."
+      },
+      {
+        "am": "«የሰው ልጅ» እና «ቲክ ቱርጌት» ያሉ አልባሞች አሉት።",
+        "en": "He has albums including 'Yasteseryal' and 'Tikur Sew'."
+      },
+      {
+        "am": "በቴዲ ስም የሚታወቅ ነው።",
+        "en": "He is known by the stage name Teddy."
+      }
+    ],
+    "feud_answers": [
+      { "text": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" }, "points": 50 },
+      { "text": { "am": "አሸንዳ አለቃ", "en": "Tilahun Gessesse" }, "points": 35 },
+      { "text": { "am": "ማህሙድ አህመድ", "en": "Mahmoud Ahmed" }, "points": 25 }
+    ],
+    "jeopardy_entries": [
+      {
+        "category": "Music",
+        "tier": 200,
+        "clue": {
+          "am": "ይህ አርቲስት «ቲክ ቱርጌት» የተሰኘ አልባም አውጥቷል።",
+          "en": "This artist released the album 'Tikur Sew'."
+        },
+        "answer": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" }
+      }
+    ]
+  },
+  {
+    "id": "aster_aweqe",
+    "name": { "en": "Aster Aweke", "am": "አስቴር አወቀ" },
+    "category": "Music",
+    "image": "/assets/celebrities/aster-aweqe.jpg",
+    "clues": [
+      {
+        "am": "በኢትዮጵያ እና በዓለም አቀፍ ድራቶች ታዋቂ ዘመረ ትዝታ ነው።",
+        "en": "She is a renowned Ethiopian singer known internationally."
+      },
+      {
+        "am": "በዋሽንግተን ዲ.ሲ. ለዓመታት ትዘፍናለች።",
+        "en": "She performed for years in Washington D.C."
+      },
+      {
+        "am": "የ«ቻርቻ» እና «በረቀ» ያሉ ስሞች አሏት።",
+        "en": "Songs like 'Checheho' and 'Bereke' are among her hits."
+      }
+    ],
+    "feud_answers": [
+      { "text": { "am": "አስቴር አወቀ", "en": "Aster Aweke" }, "points": 50 },
+      { "text": { "am": "ጥሩት ዘሪሁን", "en": "Tirunesh Zegeye" }, "points": 20 }
+    ],
+    "jeopardy_entries": [
+      {
+        "category": "Music",
+        "tier": 300,
+        "clue": {
+          "am": "ይህቷ ዘጋቢት በአሜሪካም ትዘፍናለች።",
+          "en": "This female vocalist also performs in America."
+        },
+        "answer": { "am": "አስቴር አወቀ", "en": "Aster Aweke" }
+      }
+    ]
+  },
+  {
+    "id": "haile_gebrselassie",
+    "name": { "en": "Haile Gebrselassie", "am": "ኃይሌ ገብረ ሥላሴ" },
+    "category": "Sports",
+    "image": "/assets/celebrities/haile-gebrselassie.jpg",
+    "clues": [
+      {
+        "am": "በማራቶን ዓለም አቀፍ ሻምፒዮን ነው።",
+        "en": "He is a world champion marathon runner."
+      },
+      {
+        "am": "በኦሎምፒክ ወርቅ ሜዳልያ አሸንፏል።",
+        "en": "He won Olympic gold medals."
+      },
+      {
+        "am": "ከአዲስ አበባ የተወለደ ታዋቂ ሩጫ ተጫዋች ነው።",
+        "en": "This famous runner was born in Addis Ababa."
+      }
+    ],
+    "feud_answers": [
+      { "text": { "am": "ኃይሌ ገብረ ሥላሴ", "en": "Haile Gebrselassie" }, "points": 50 },
+      { "text": { "am": "ከነኒሳ በቀለ", "en": "Kenenisa Bekele" }, "points": 40 }
+    ],
+    "jeopardy_entries": [
+      {
+        "category": "Sports",
+        "tier": 200,
+        "clue": {
+          "am": "ይህ ሰው በ10,000 ሜትር ኦሎምፒክ ወርቅ አሸንፏል።",
+          "en": "This person won Olympic gold in the 10,000 meters."
+        },
+        "answer": { "am": "ኃይሌ ገብረ ሥላሴ", "en": "Haile Gebrselassie" }
+      }
+    ]
+  },
+  {
+    "id": "selam_tesfaye",
+    "name": { "en": "Selam Tesfaye", "am": "ሰላም ተስፋዬ" },
+    "category": "Film",
+    "image": "/assets/celebrities/selam-tesfaye.jpg",
+    "clues": [
+      {
+        "am": "በኢትዮጵያዊ ፊልሞች ታዋቂ ተዋናይት ናት።",
+        "en": "She is a well-known actress in Ethiopian films."
+      },
+      {
+        "am": "በድራማዎች እና በሲነማ ብዙ ሚናዎች ተጫውታለች።",
+        "en": "She has played many roles in dramas and cinema."
+      },
+      {
+        "am": "ስሟ ሰላም ተስፋዬ ነው።",
+        "en": "Her name is Selam Tesfaye."
+      }
+    ],
+    "feud_answers": [
+      { "text": { "am": "ሰላም ተስፋዬ", "en": "Selam Tesfaye" }, "points": 45 },
+      { "text": { "am": "ሀንጎታ ሜክቦን", "en": "Hanan Tarik" }, "points": 30 }
+    ],
+    "jeopardy_entries": [
+      {
+        "category": "Film",
+        "tier": 100,
+        "clue": {
+          "am": "ይህቷ ተዋናይት በኢትዮጵያዊ ፊልም ኢንዱስትሪ ታዋቂ ናት።",
+          "en": "This actress is known in the Ethiopian film industry."
+        },
+        "answer": { "am": "ሰላም ተስፋዬ", "en": "Selam Tesfaye" }
+      }
+    ]
+  },
+  {
+    "id": "mulatu_astatke",
+    "name": { "en": "Mulatu Astatke", "am": "ሙላቱ አስታጥቄ" },
+    "category": "Music",
+    "image": "/assets/celebrities/mulatu-astatke.jpg",
+    "clues": [
+      {
+        "am": "የኢትዮጵያ ጃዝ እና የኢትዮጵያዊ ስታይል ፈጣሪ ታዋቂ ነው።",
+        "en": "He is famous for Ethiopian jazz and Ethio-jazz."
+      },
+      {
+        "am": "ቪቡሎፎን እና ክህሎት ተዋናይ ነው።",
+        "en": "He is a vibraphonist and composer."
+      },
+      {
+        "am": "በላንቅ ስም ሙላቱ አስታጥቄ ይታወቃል።",
+        "en": "He is known worldwide as Mulatu Astatke."
+      }
+    ],
+    "feud_answers": [
+      { "text": { "am": "ሙላቱ አስታጥቄ", "en": "Mulatu Astatke" }, "points": 50 },
+      { "text": { "am": "አባተ ሃይሌ", "en": "Abbate Barihun" }, "points": 25 }
+    ],
+    "jeopardy_entries": [
+      {
+        "category": "Music",
+        "tier": 400,
+        "clue": {
+          "am": "ይህ ሙዚቀኛ ኢትዮ-ጃዝን ወደ ዓለም አቀፍ ትኩረት አምጥቷል።",
+          "en": "This musician brought Ethio-jazz to global attention."
+        },
+        "answer": { "am": "ሙላቱ አስታጥቄ", "en": "Mulatu Astatke" }
+      }
+    ]
+  }
+]

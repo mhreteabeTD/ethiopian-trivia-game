@@ -1,0 +1,12 @@
+You are helping build a Telegram Mini App trivia game about Ethiopian celebrities.
+
+Rules:
+- Never hardcode UI text; always use the i18n system (am/en)
+- Game state always lives on the backend
+- New games added by copying _template and updating registry.js only
+- All scoring logic lives in engine.py, never in React components
+- Celebrity names always shown in both Amharic and English
+- Lyrics always in their original language, never translated
+- Pillow handles all image generation for the Mashup game
+- Keep each game fully isolated — no cross-game imports
+- answer_requires and reveal_style drive all song game behavior

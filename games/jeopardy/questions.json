@@ -1,0 +1,12 @@
+[
+  {
+    "category": "Music",
+    "tier": 200,
+    "clue": {
+      "am": "ይህ አርቲስት «ቲክ ቱርጌት» አልባም አውጥቷል።",
+      "en": "This artist released the album 'Tikur Sew'."
+    },
+    "answer": { "am": "ቴዲ አፍሮ", "en": "Teddy Afro" },
+    "points": 200
+  }
+]

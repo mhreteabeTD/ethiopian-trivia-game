@@ -1,0 +1,50 @@
+{
+  "app": {
+    "title": "Ethiopian Celebrity Trivia",
+    "subtitle": "Choose a game and play",
+    "playNow": "Play Now"
+  },
+  "nav": {
+    "home": "Home",
+    "languageToggle": "አማርኛ"
+  },
+  "home": {
+    "chooseGame": "Choose a game",
+    "players": "Players"
+  },
+  "lobby": {
+    "waiting": "Waiting for players...",
+    "startGame": "Start game",
+    "back": "Back"
+  },
+  "game": {
+    "score": "Score",
+    "timeLeft": "Time left",
+    "submit": "Submit",
+    "comingSoon": "Coming soon",
+    "playingAs": "Playing as",
+    "back": "Back"
+  },
+  "games": {
+    "whoami": {
+      "title": "Who Am I?",
+      "description": "Guess the celebrity from clues"
+    },
+    "feud": {
+      "title": "Celebrity Feud",
+      "description": "Race to match top survey answers"
+    },
+    "jeopardy": {
+      "title": "Jeopardy",
+      "description": "Pick a category and tier, answer the clue"
+    },
+    "mashup": {
+      "title": "Celebrity Mashup",
+      "description": "Name both celebrities in the split face"
+    },
+    "songguess": {
+      "title": "Guess the Song",
+      "description": "Identify songs from lyrics"
+    }
+  }
+}
